@@ -1,0 +1,60 @@
+{
+  "site": {
+    "ink": {
+      "name": "Ink",
+      "hex": "#121717"
+    },
+    "ink-deep": {
+      "name": "Ink Deep",
+      "hex": "#0a0e0e"
+    },
+    "ink-raised": {
+      "name": "Ink Raised",
+      "hex": "#1c2323"
+    },
+    "teal": {
+      "name": "Compound Teal",
+      "hex": "#254441"
+    },
+    "surface": {
+      "name": "Surface Light",
+      "hex": "#f2f1ef"
+    },
+    "white": {
+      "name": "White",
+      "hex": "#ffffff"
+    }
+  },
+  "photography": {
+    "pool": {
+      "name": "Pool Turquoise",
+      "hex": "#1b9ca8",
+      "from": "Oasis, Sol and Noir pools"
+    },
+    "teak": {
+      "name": "Oasis Teak",
+      "hex": "#54261d",
+      "from": "Oasis wooden floors"
+    },
+    "velvet": {
+      "name": "Sol Velvet",
+      "hex": "#4b2341",
+      "from": "Sol living-room velvet"
+    },
+    "slate": {
+      "name": "Noir Slate",
+      "hex": "#737578",
+      "from": "Slate walls and terrace tiles"
+    },
+    "garden": {
+      "name": "Garden Green",
+      "hex": "#567318",
+      "from": "Planting round the pools"
+    }
+  },
+  "type": {
+    "display": "Bodoni Moda 400 (+ italic), uppercase, tracking -0.01em",
+    "label": "Newsreader 400, uppercase, tracking .04-.2em, set in (PARENTHESES)",
+    "body": "Nunito Sans 300/400 (Avenir Next on Apple devices)"
+  }
+}
